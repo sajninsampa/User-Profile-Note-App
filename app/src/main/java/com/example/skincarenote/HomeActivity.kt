@@ -63,6 +63,7 @@ class HomeActivity : AppCompatActivity() {
                 intent.putExtra("name",note.name)
                 intent.putExtra("address",note.address)
                 intent.putExtra("phone",note.phone)
+                intent.putExtra("email",note.email)
                 startActivity(intent)
             },
             onDelete = { note ->

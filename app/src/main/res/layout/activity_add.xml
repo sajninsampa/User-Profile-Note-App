@@ -5,72 +5,99 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:paddingHorizontal="20dp"
-    android:background="@color/white"
+    android:padding="20dp"
     tools:context=".AddActivity">
-
 
     <TextView
         android:id="@+id/title"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="40dp"
-        android:padding="8dp"
-        android:text="Skin Care Note"
+        android:text=" User Profile Note App "
         android:textAlignment="center"
-        android:textColor="@color/black"
+        android:textColor="#5A2E8A"
         android:textSize="28sp"
         android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
+        android:letterSpacing="0.04"
+        android:layout_marginTop="22dp"
+        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"/>
 
-    <EditText
-        android:id="@+id/nameET"
-        android:hint="Enter your name"
-        android:padding="8dp"
-        android:layout_marginTop="80dp"
-        android:textSize="18sp"
-        android:textColor="@color/black"
-        android:layout_width="match_parent"
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/title"/>
-    <EditText
-        android:id="@+id/addressET"
-        android:hint="Enter your Address"
-        android:padding="8dp"
-        android:layout_marginTop="30dp"
-        android:textSize="18sp"
-        android:textColor="@color/black"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        app:layout_constraintStart_toStartOf="@id/nameET"
-        app:layout_constraintEnd_toEndOf="@id/nameET"
-        app:layout_constraintTop_toBottomOf="@id/nameET"/>
-    <EditText
-        android:id="@+id/phoneET"
-        android:hint="Enter your Phone"
-        android:padding="8dp"
-        android:layout_marginTop="30dp"
-        android:textSize="18sp"
-        android:textColor="@color/black"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        app:layout_constraintStart_toStartOf="@id/addressET"
-        app:layout_constraintEnd_toEndOf="@id/addressET"
-        app:layout_constraintTop_toBottomOf="@id/addressET"/>
-
-    <Button
-        android:id="@+id/button"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Save"
         android:layout_marginTop="24dp"
-        android:backgroundTint="@color/black"
-        app:layout_constraintEnd_toEndOf="@+id/phoneET"
-        app:layout_constraintStart_toStartOf="@+id/phoneET"
-        app:layout_constraintTop_toBottomOf="@+id/phoneET" />
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardCornerRadius="22dp"
+        app:cardElevation="10dp"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 🟣 Name Field -->
+            <EditText
+                android:id="@+id/nameET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Enter your Name"
+                android:padding="14dp"
+                android:textSize="17sp"
+                android:textColor="#3D3D3D"/>
+
+
+            <EditText
+                android:id="@+id/addressET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="16dp"
+                android:hint="Enter your Address"
+                android:padding="14dp"
+                android:textSize="17sp"
+                android:textColor="#3D3D3D"/>
+
+
+            <EditText
+                android:id="@+id/emailET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="16dp"
+                android:hint="Enter your Email"
+                android:padding="14dp"
+                android:textSize="17sp"
+                android:textColor="#3D3D3D"/>
+
+            <EditText
+                android:id="@+id/phoneET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="16dp"
+                android:hint="Enter your Phone"
+                android:padding="14dp"
+                android:textSize="17sp"
+                android:textColor="#3D3D3D"/>
+
+
+            <Button
+                android:id="@+id/button"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Save Profile"
+                android:textSize="20sp"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#8B4CDB"
+                android:textColor="#FFFFFF"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.03"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

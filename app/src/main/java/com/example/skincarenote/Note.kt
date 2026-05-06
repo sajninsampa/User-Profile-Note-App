@@ -1,5 +1,6 @@
 package com.example.skincarenote
 
+import android.R
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
@@ -10,5 +11,6 @@ data class Note(
     val id :Int =0,
     val name: String,
     val address: String,
-    val phone:String
+    val phone:String,
+    val email: String
 )
